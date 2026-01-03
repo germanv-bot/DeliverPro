@@ -1,0 +1,12 @@
+{
+  "name": "deliverpro",
+  "version": "1.0.0",
+  "description": "Sistema de órdenes WhatsApp para restaurantes",
+  "scripts": {
+    "install:all": "cd frontend && npm install && cd ../backend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\""
+  },
+  "keywords": ["whatsapp", "restaurant", "orders"],
+  "author": "DeliverPro",
+  "license": "PROPRIETARY"
+}
